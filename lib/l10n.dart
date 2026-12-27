@@ -6,7 +6,6 @@ extension LangX on Lang {
   String get label => this == Lang.ar ? 'العربية' : 'English';
 }
 
-/// كل نصوص الواجهة في مكان واحد: عربي أولًا وإنجليزي كامل.
 class S {
   const S(this.lang);
 
