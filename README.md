@@ -12,11 +12,15 @@ shared_preferences for local JSON persistence, flutter_localizations for Arabic 
 Material strings, Almarai bundled as the UI font, custom painters for the ring and the
 chart. `flutter analyze` → No issues found. Golden tests render the screenshots.
 
-**Screenshots (in `screenshots/`).**
-- `tasks-today-light.png` — Today, light
-- `tasks-task-editor-light.png` — Add/edit task, light
-- `tasks-lists-dark.png` — Lists, dark
-- `tasks-stats-dark.png` — Stats, dark
+## Screenshots
+
+| Today, light | Add task, light |
+| --- | --- |
+| <img src="screenshots/tasks-today-light.png" width="230" alt="Today screen, light theme"> | <img src="screenshots/tasks-task-editor-light.png" width="230" alt="Add task screen, light theme"> |
+
+| Lists, dark | Stats, dark |
+| --- | --- |
+| <img src="screenshots/tasks-lists-dark.png" width="230" alt="Lists screen, dark theme"> | <img src="screenshots/tasks-stats-dark.png" width="230" alt="Stats screen, dark theme"> |
 
 **How to run.** Open the folder in Android Studio (or `flutter pub get` then
 `flutter run`). Regenerate the screenshots with `flutter test --update-goldens`.
